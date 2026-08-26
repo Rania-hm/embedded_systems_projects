@@ -1,0 +1,23 @@
+# Arduino / build files
+*.bin
+*.hex
+*.elf
+*.map
+
+# Build directories
+build/
+build_*/
+
+# VS Code
+.vscode/
+
+# PlatformIO
+.pio/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
