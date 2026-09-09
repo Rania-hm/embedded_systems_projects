@@ -121,7 +121,5 @@ embedded_systems_projects/
 ├── LICENSE
 │
 └── ESP32_MPU6050_Vibration_Monitor/
-    └── README.md
-te_machine/
-    ├── 07_fault_persistence/
-    └── README.md
+    
+
